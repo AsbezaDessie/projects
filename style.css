@@ -1,0 +1,13 @@
+body{
+    background-color: aquamarine;
+}
+.header{
+    background-color: rgb(76, 156, 76);
+}
+.pf{
+    color: white;
+}
+.ps{
+    border: 1px solid;
+    border-color: red;
+}
